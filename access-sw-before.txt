@@ -1,0 +1,7 @@
+! Fictional lab, sanitized
+hostname training-sw
+interface GigabitEthernet0/1
+ description Training desk
+ switchport mode access
+ switchport access vlan 20
+!
